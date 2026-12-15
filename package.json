@@ -1,0 +1,6 @@
+{
+  "name": "vanishing-atelier",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node serve.ts" }
+}
